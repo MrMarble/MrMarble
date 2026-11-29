@@ -8,7 +8,7 @@ I'm **Alvaro**, a Software Developer from Spain working at RedHat with a strong 
 
 </br>
 
-Ever since I joined GitHub **13** years ago, I pushed **15063** commits, opened **204** issues, submitted **622** pull requests, received **1082** stars across **123** personal projects, and contributed to **9** public repositories.
+Ever since I joined GitHub **13** years ago, I pushed **15063** commits, opened **204** issues, submitted **622** pull requests, received **1081** stars across **123** personal projects, and contributed to **9** public repositories.
 
 
 If you want to support my work, consider [sponsoring me](https://github.com/sponsors/mrmarble)! 💖
